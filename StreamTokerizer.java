@@ -1,0 +1,6 @@
+/**
+ * StreamTokerizer
+ */
+public class StreamTokerizer {
+
+}
